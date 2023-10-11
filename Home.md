@@ -12,5 +12,5 @@ Main articles are the following :
 - [[Installation|Installation]];
 - [[Contributing|Contributing]];
 - [[Common issues|Common-Issues]];
-- [[Submitting an issue|Reporting-An-Issue]];
+- [[Submitting an issue|Submitting-An-Issue]];
 - [[Extending the addon|Extending-The-Addon]].
