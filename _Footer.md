@@ -1,2 +1,2 @@
-Western Goods Wiki — 2023  
+Western Goods — NLTP_ASHES — 2023  
 [GitHub](https://github.com/nltp-ashes/Western-Goods) | [ModDB](https://www.moddb.com/mods/stalker-anomaly/addons/western-goods) | [Discord](https://discord.gg/7Z8S2qg) | [Trello](https://trello.com/b/HBWc6R8g/development-board)
