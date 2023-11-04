@@ -5,6 +5,13 @@
 # ISSUES
 ### [[Common issues|Common-Issues]]
 ### [[Submitting an issue|Submitting-An-Issue]]
+# CONTENT OF THE ADDON
+### [[Storylines|Storylines]]
+### [[Non-Playable Characters|Non-Playable-Characters]]
+### [[Gameplay features|Gameplay-Features]]
+### [[Devices|Devices]]
+### [[Consumables|Consumables]]
+### [[Misc|Misc]]
 # EXTENDING THE ADDON
 ### [[Extending the addon|Extending-The-Addon]]
 - [[Extending ReadableUI|Extending-ReadableUI]]
