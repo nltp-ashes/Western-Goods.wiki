@@ -96,7 +96,7 @@ If you want to make an existing item readable, create a file called `mod_system_
 **File :** `gamedata/configs/mod_system_rick.ltx`
 ```ini
 ![replaceme]
-readable                                         = true
+wg_readable                                      = true
 use1_functor                                     = western_goods_usable_items.menu_view
 use1_action_functor                              = western_goods_usable_items.use_item
 use1_allow_db                                    = true
@@ -118,7 +118,7 @@ Note : this can also be placed in a file `gamedata/configs/mod_system_<something
 inv_name                                         = st_rick
 inv_name_short                                   = st_rick_s
 description                                      = st_rick_descr
-readable                                         = true
+wg_readable                                      = true
 use1_functor                                     = western_goods_usable_items.menu_view
 use1_action_functor                              = western_goods_usable_items.use_item
 use1_allow_db                                    = true
