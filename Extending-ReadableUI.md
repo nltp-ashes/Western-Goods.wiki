@@ -97,8 +97,8 @@ If you want to make an existing item readable, create a file called `mod_system_
 ```ini
 ![replaceme]
 wg_readable                                      = true
-use1_functor                                     = western_goods_usable_items.menu_view
-use1_action_functor                              = western_goods_usable_items.use_item
+use1_functor                                     = western_goods_ui_readable.menu_view
+use1_action_functor                              = western_goods_ui_readable.use_item
 use1_allow_db                                    = true
 ```
 
@@ -119,8 +119,8 @@ inv_name                                         = st_rick
 inv_name_short                                   = st_rick_s
 description                                      = st_rick_descr
 wg_readable                                      = true
-use1_functor                                     = western_goods_usable_items.menu_view
-use1_action_functor                              = western_goods_usable_items.use_item
+use1_functor                                     = western_goods_ui_readable.menu_view
+use1_action_functor                              = western_goods_ui_readable.use_item
 use1_allow_db                                    = true
 ```
 
