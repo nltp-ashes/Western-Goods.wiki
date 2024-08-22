@@ -11,9 +11,9 @@ In this document, you will find a minimalist guide to get started with Western G
 # Starting the storylines
 
 There are 3 questlines.
-- "Chernenko Brothers" is started by talking to someone in the basement of the Flea Market, at the Garbage;
-- "Helicopter Delivery" is started by talking to a trader, upstairs of the book store, in Pripyat Outskirts;
-- The last one, "Contract Work" is unlocked after finishing "Helicopter Delivery", by talking with Dushman in Deadcity.
+- ["Chernenko Brothers"](#chernenko-brothers) is started by talking to someone in the basement of the Flea Market, at the Garbage;
+- ["Helicopter Delivery"](#helicopter-delivery) is started by talking to a trader, upstairs of the book store, in Pripyat Outskirts;
+- The last one, ["Contract Work"](#contract-work) is unlocked after finishing "Helicopter Delivery", by talking with Dushman in Deadcity.
 
 ---
 
@@ -37,7 +37,7 @@ TODO
 
 ---
 
-# Chernenko Brothers
+# Helicopter Delivery
 
 ## Road Bumps
 
@@ -53,7 +53,7 @@ TODO
 
 ---
 
-# Chernenko Brothers
+# Contract Work
 
 ## Kolobok
 
