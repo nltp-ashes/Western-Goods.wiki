@@ -15,3 +15,6 @@
 # EXTENDING THE ADDON
 ### [[Extending the addon|Extending-The-Addon]]
 - [[Extending ReadableUI|Extending-ReadableUI]]
+- [[Extending Procedural Guides|Extending-Procedural-Guides]]
+- [[Extending EUR/USD Trade System|Extending-EUR-USD-Trade-System]]
+- [[Extending Flea Market System|Extending-EUR-USD-Trade-System]]
