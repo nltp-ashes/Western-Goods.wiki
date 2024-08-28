@@ -103,7 +103,7 @@ stack trace:
 > You probably think you are smarter than the rest of us, thus allowing you to make that claim without actually checking.
 
 **Solution:**
-> 1. The last 9 people that told me that, had in fact, an outdated version of the Modded Exes;
+> 1. The last 10 people that told me that, had in fact, an outdated version of the Modded Exes;
 > 2. Proceed to *[ISSUE #2](#issue-2)* and/or *[ISSUE #6](#issue-6)*.
 
 ---
