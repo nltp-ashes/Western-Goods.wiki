@@ -1,2 +1,2 @@
-Western Goods — NLTP_ASHES — 2024  
+Western Goods — NLTP_ASHES — 2025  
 [GitHub](https://github.com/nltp-ashes/Western-Goods) | [ModDB](https://www.moddb.com/mods/stalker-anomaly/addons/western-goods) | [Discord](https://discord.gg/7Z8S2qg) | [GitHub Project](https://github.com/users/nltp-ashes/projects/1)
