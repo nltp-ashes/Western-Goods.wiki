@@ -64,15 +64,11 @@ In this guide, we will explore the two most common mod managers for S.T.A.L.K.E.
 
 ## Installing using MO2
 
-If you decide to install the addon with MO2, locate your `mods` folder (the folder containing the sources of all your mods) on your computer.
+If you decide to install the addon with MO2, simply click "Install a new mod from an archive", second button from the top left of MO2.
 
-Once you have located this folder, create a `Western Goods` folder inside of it.
+A window will open, and from there, you can just follow the instructions.
 
-Inside this `Western Goods` folder, move over the `gamedata` folder from the archive you downloaded.
-
-In the end, you should end up with a path like this : `.../mods/Western Goods/gamedata/...`.
-
-Now, simply head to MO2, and tick the box next to "Western Goods" in your list.
+Once the addon has been installed, tick the box next to "Western Goods" in your mod list.
 
 ---
 
