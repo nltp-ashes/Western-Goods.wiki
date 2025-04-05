@@ -121,3 +121,38 @@ stack trace:
 > 3. If the issue persists, reinstall [Anomaly's Modded Exes](https://github.com/themrdemonized/STALKER-Anomaly-modded-exes);
 > 4. If you're still getting an error, reinstall [Anomaly's Modded Exes](https://github.com/themrdemonized/STALKER-Anomaly-modded-exes);
 > 5. If it still doesn't work, you may not be suited for using addons. Stick with vanilla Anomaly please.
+
+---
+
+# **Issue #7**
+```
+FATAL ERROR
+ 
+[error]Expression    : <no expression>
+[error]Function      : CInifile::Load::<lambda_b21972fd654150f2564380962c2860ba>::()::<lambda_eda6dbb4f550d9cbcae19308e6dd43d8>::operator ()
+[error]File          : D:\a\xray-monolith\xray-monolith\src\xrCore\Xr_ini.cpp
+[error]Line          : 371
+[error]Description   : fatal error
+[error]Arguments     : Duplicate section 'wg_sprite_can' wasn't marked as an override.
+ 
+Override section by prefixing it with '!' (![wg_sprite_can]) or give it a unique name.
+ 
+Check this file and its DLTX mods:
+"d:/stalker anomaly\gamedata\configs\items\items\animations_settings.ltx",
+file with section "mod_animations_settings_western_goods.ltx",
+file with duplicate "mod_animations_settings_western_goods_drinks.ltx"
+ 
+
+stack trace:
+
+! [LUA]  0 : [C  ] ini_file
+! [LUA]  1 : [main] d:/stalker anomaly\gamedata\scripts\ssfx_weapons_dof.script(49) : 
+! [LUA]  2 : [C  ] __index
+! [LUA]  3 : [Lua] d:/stalker anomaly\gamedata\scripts\axr_main.script(317) : on_game_start
+! [LUA]  4 : [Lua] d:/stalker anomaly\gamedata\scripts_g.script(82) : 
+```
+**Description:**
+> You are using [FDDA Enhanced Food Animations](https://www.moddb.com/mods/stalker-anomaly/addons/fdda-enhanced-animations-food-n-drinks)'s patch for WG. The problem is this patch is outdated and should not be used anymore.
+
+**Solution:**
+> 1. Reinstall FDDA Enhanced Food Animations without the WG patch it comes with.
