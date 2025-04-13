@@ -20,7 +20,7 @@ In total, you will need to create :
 First step : we prepare a texture. For this purpose, you can use whatever software you want. If you don't know what to use, you can use [Paint.NET](https://www.getpaint.net/download.html#download).
 
 A few rules are in order : 
-- Your texture must have a ration of `2:1`. That means that it must be exactly twice as wide as it is tall;
+- Your texture must have a ratio of `2:1`. That means that it must be exactly twice as wide as it is tall;
 - Your texture should ideally have a resolution that is a power of two (`512`, `1024`, `2048`, `4096`, etc) in order to display correctly on Dx8/Dx9;
 - Your texture should have a transparent background.
 
